@@ -2,7 +2,7 @@ Need to find out:
 On Setup
 What directory structure do i want?
 How to config the test runner to run tests from other directory other than from /src?
-How to set up Webpack run SASS?
+How to set up Webpack running SASS?
 Assuming webpack was already installed. There should be a webpack.config.js under the root dir
 What is webpack-cli for?
 - In order to use webpack.config.js, you need webpack-cli
